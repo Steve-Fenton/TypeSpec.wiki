@@ -1,4 +1,4 @@
-#No step definition defined
+# No step definition defined
 
 This message is displayed when no step definition could be matched to the specification.
 
