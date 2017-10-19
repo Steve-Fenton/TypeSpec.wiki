@@ -1,3 +1,15 @@
+## No tests run
+
+Check that you have called the `AutoRunner`, the minimal example for running tests are the following three lines.
+
+    import { AutoRunner } from './Scripts/TypeSpec/TypeSpec';
+
+    import './CalculatorSteps';
+
+    AutoRunner.run(
+        '/Specifications/Basic.txt'
+    );
+
 ## No step definition defined
 
 This message is displayed when no step definition could be matched to the specification.
