@@ -1,4 +1,4 @@
-# No step definition defined
+## No step definition defined
 
 This message is displayed when no step definition could be matched to the specification.
 
@@ -6,7 +6,7 @@ The message is accompanied by the code you need to drop into a step definition c
 
 If you have placed the step into your step definition class, check the following:
 
-## Import the Step Definitions
+### Import the Step Definitions
 
 Don't forget to import the module containing the step definitions using the following special syntax:
 
